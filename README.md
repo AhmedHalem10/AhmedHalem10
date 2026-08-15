@@ -1,16 +1,29 @@
-## Hi there 👋
+ Hi there, I'm Ahmed Mahmood 👋 
 
-<!--
-**AhmedHalem10/AhmedHalem10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ 📊 Data Analyst | Data Engineering & AI Enthusiast
 
-Here are some ideas to get you started:
+I am a passionate Data Analyst focused on turning complex datasets into actionable business insights. With a strong foundation in data engineering, machine learning, and interactive visualization, I build end-to-end data pipelines and analytical solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+ 🛠️ Tech Stack & Tools
+
+- Data Analysis & Viz: Python (Pandas, NumPy, Matplotlib, Seaborn), SQL, Power BI, Excel
+- Data Engineering & Cloud: Database Management, Data Pipelines, Google Sheets API
+- AI & ML: Predictive Modeling, Applied Machine Learning, Research & Technical Writing
+- Development: HTML, Software & App Architecture
+
+---
+
+ 🚀 Key Projects
+
+- 📌 Educational Platform Management System: Architecture and automated data pipelines using Google Sheets API & Python.
+- 📌 Exploratory Data Analysis & Machine Learning: Applied data projects featuring predictive analytics and clear business storytelling.
+
+---
+
+ 📫 Connect with Me
+
+- Location: Egypt 🇪🇬
+- Targeting: Open to opportunities in Germany 🇩🇪
+- GitHub: [github.com/AhmedHalem10](https://github.com/AhmedHalem10)
